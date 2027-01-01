@@ -3,10 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="河合龍樹が開発するアプリの案内・お問い合わせ・プライバシーポリシー。">
-  <title>アプリ | Tatsuki Apps</title>
+  <title>Parryi（パリー）｜撮影時刻が入るiPhone動画日記・旅行VLOGアプリ</title>
+  <meta name="description" content="移動や滞在に合わせて撮影をお知らせ。同じ日に撮った動画を白い余白と撮影時刻付きでつなぎ、後から声を添えられるiPhoneアプリ。無料・アカウント登録不要。">
+  <link rel="canonical" href="https://kojihoshino.github.io/tatsuki-apps/">
+  <meta property="og:title" content="Parryi｜時間の残る動画日記">
+  <meta property="og:description" content="旅先で撮るきっかけから、帰って声を添えるところまで。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kojihoshino.github.io/tatsuki-apps/">
+  <meta property="og:image" content="https://kojihoshino.github.io/tatsuki-apps/assets/parryi-app-icon.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Parryi","alternateName":"パリー","operatingSystem":"iOS","applicationCategory":"MultimediaApplication","downloadUrl":"https://apps.apple.com/jp/app/parryi/id6828380728","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"}}</script>
   <link rel="stylesheet" href="./styles.css">
+  <style>
+  .hero{display:grid;grid-template-columns:1fr auto;align-items:center;gap:32px;padding:64px 0}
+  .hero img{border-radius:22%;width:min(18vw,160px);height:auto}
+  .download{display:inline-block;color:white;background:#191918;border-radius:32px;padding:13px 22px;text-decoration:none;font-weight:600;margin:22px 0 10px}
+  .download:hover{background:#41413e}
+  .day{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;border-block:1px solid var(--line);padding:36px 0}
+  .day b{font:italic 32px Georgia,serif}.day h3{margin:12px 0 4px}.day p{margin:0;font-size:15px}
+  .answers{max-width:740px;margin:56px auto}.answers h3{margin:28px 0 6px}.answers p{margin:0}
+  @media(max-width:700px){.hero,.day{grid-template-columns:1fr}.hero{gap:16px;padding:32px 0}.hero img{grid-row:1;width:64px}.hero h1{font-size:clamp(24px,7vw,34px)}.download{font-size:14px}}
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">本文へ移動</a>
@@ -15,21 +31,33 @@
     <nav aria-label="メインメニュー"><a href="./index.html" aria-current="page">アプリ</a><a href="./support.html">お問い合わせ</a><a href="./privacy.html">プライバシー</a></nav>
   </header>
   <main id="main" tabindex="-1">
-      <section class="intro"><p class="eyebrow">INDEPENDENT APP DEVELOPMENT</p>
-      <h1>2秒以上、好きな長さで撮れる。<br>難しい編集なしで、本格的なVLOGに。</h1>
-      <p class="lead">アフレコで声を添えて、YouTubeやSNSへ。</p></section>
-      <section class="app" aria-labelledby="parryi-title">
-        <img class="app-mark" src="./assets/parryi-app-icon.png" width="180" height="180" alt="" decoding="async">
-        <div><p class="eyebrow">VLOG CAMERA · iPHONE</p>
-        <h2 id="parryi-title">Parryi <span class="status">開発中</span></h2>
-        <p>Parryiは、日常や旅行で撮りためるだけで、ひとつのVLOGにまとめられるアプリです。</p>
-        <p>白いフレームと撮影時刻で、その日の空気を残せます。シネマ風の色味で、いつもの風景も印象的に。縦向き・横向きの撮影に対応し、長さや場所の表示も調整できます。</p>
-        <p>アフレコも、場面を選んで話すだけ。映像を見ながら、気軽に声を添えられます。</p>
-        <p>完成動画はアルバムに保存。写真アプリへ保存したり、共有してYouTubeやSNSへの投稿に使えます。</p>
-        <p class="muted">公開時期は未定です。ダウンロードリンクは公開後に掲載します。</p>
-        <div class="links"><a href="./privacy.html">プライバシーポリシー <span aria-hidden="true">↗</span></a><a href="./support.html">お問い合わせ <span aria-hidden="true">↗</span></a></div></div>
-      </section>
-    </main>
+    <section class="hero">
+      <div><p class="eyebrow">PARRYI　/　iPHONE 動画日記</p>
+      <h1>旅の途中も、何気ない日も。<br>撮った時刻が残る動画日記。</h1>
+      <p class="lead">Parryi（パリー）は、短い動画を撮影順につないで、白い余白に時刻を添えるiPhoneアプリです。旅先では撮影のタイミングをお知らせ。帰ってから、好きな場面に声を入れられます。</p>
+      <a class="download" href="https://apps.apple.com/jp/app/parryi/id6828380728">App Storeで無料ダウンロード ↗</a><br><small>無料　／　アカウント登録不要</small></div>
+      <img src="./assets/parryi-app-icon.png" alt="Parryiのアイコン" width="180" height="180">
+    </section>
+    <section aria-label="ある一日の記録例" class="day">
+      <div><b>08:12</b><h3>出発のホームで</h3><p>旅行モードは移動の始まりや、移動先での滞在をきっかけに通知します。残したい瞬間に、自分で録画を始めます。</p></div>
+      <div><b>13:46</b><h3>海辺の喫茶店で</h3><p>カップを置く音も、窓から見えた海も、好きな長さで。場所名は後から直したり、表示をオフにしたりできます。</p></div>
+      <div><b>21:05</b><h3>家に帰ったら</h3><p>残したい動画を選んで、海の場面に「ここで初めて晴れた」とひと言。完成したVLOGはアルバムで見返せます。</p></div>
+    </section>
+    <section class="answers">
+      <h2>Parryiで残せる動画</h2>
+      <h3>毎日決まった時間に撮りたいときは？</h3>
+      <p>毎日1回の時刻指定と、時間帯を選べる毎時間の通知があります。旅行モードにはバックグラウンドの位置情報と通知の許可が必要です。通常の撮影と編集はどちらも許可せずに使えます。</p>
+      <h3>どの動画をつなげられますか？</h3>
+      <p>バージョン1.0.1では、Parryiで同じ日に同じ向きで撮影したクリップが対象です。縦・横の両方に対応し、使う場面と長さを選んでフルHDで書き出せます。</p>
+      <h3>撮影中に話さなくても大丈夫？</h3>
+      <p>映像を見ながら、クリップごとに録音したり、複数の場面にまたがって話したりできます。現地の音と後から入れた声は別々に音量を調整できます。</p>
+      <h3>音楽は最初だけ流せますか？</h3>
+      <p>本編が3分以上なら10秒のオープニングを追加できます。yuhei miuraさんの15曲から選んだ音楽は冒頭だけ。短い動画もオープニングなしで作れます。</p>
+      <h3>SNSに公開せずに使えますか？</h3>
+      <p>撮影した動画の編集と保存は端末内で行います。完成した動画を写真アプリに保存して、家族にだけ送ることもできます。</p>
+      <a class="download" href="https://apps.apple.com/jp/app/parryi/id6828380728">App Storeで無料ダウンロード ↗</a>
+    </section>
+  </main>
   <footer><span>河合龍樹 / カワイタツキ</span><a href="./support.html">お問い合わせ</a></footer>
 </body>
 </html>
